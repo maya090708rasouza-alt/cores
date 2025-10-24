@@ -1,0 +1,28 @@
+
+ img{
+    width: 200px;
+    height: 200px;
+ }
+
+ h1 {
+    color: black;
+    text-align: justify;
+ }
+  h2{ 
+    color: rgb(0, 0, 0);
+  }
+   #red{
+    color:red;
+   }
+   #blue{
+    color: rgb(0, 132, 255);
+   }
+   #orange{
+    color: orange
+   }
+   #green{
+    color:green
+   }
+   #yellow{
+    color: yellow
+   }
